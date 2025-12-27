@@ -903,7 +903,7 @@ function showProperties(field: FormField): void {
         </div>
         `
     } else if (field.type === 'date') {
-        const formats = ['mm/dd/yyyy', 'dd/mm/yyyy', 'mm/yy', 'dd/mm/yy', 'yyyy/mm/dd', 'mmm d, yyyy', 'd-mmm-yy', 'yy-mm-dd']
+        const formats = ['mm/dd/yyyy', 'dd/mm/yyyy', 'mm/yy', 'dd/mm/yy', 'yyyy/mm/dd', 'mmm d, yyyy', 'd-mmm-yy', 'yy-mm-dd', 'yyyy-mm-dd', 'dd.mm.yy', 'dd.mm.yyyy']
         specificProps = `
         <div>
             <label class="block text-xs font-semibold text-gray-300 mb-1">Date Format</label>
